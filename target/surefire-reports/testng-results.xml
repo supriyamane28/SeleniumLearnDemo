@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-22T16:37:32 IST" name="ParameterizedSuite" finished-at="2025-11-22T16:37:48 IST" duration-ms="16188">
+  <suite started-at="2025-11-22T17:15:43 IST" name="ParameterizedSuite" finished-at="2025-11-22T17:16:00 IST" duration-ms="16133">
     <groups>
     </groups>
-    <test started-at="2025-11-22T16:37:32 IST" name="ChromeTest" finished-at="2025-11-22T16:37:48 IST" duration-ms="15954">
+    <test started-at="2025-11-22T17:15:43 IST" name="ChromeTest" finished-at="2025-11-22T17:15:59 IST" duration-ms="15707">
       <class name="SeleniumDemo.SeleniumDemo.Sample4">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@363f6148]" started-at="2025-11-22T16:37:32 IST" name="setup" finished-at="2025-11-22T16:37:37 IST" duration-ms="4331" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@363f6148]" started-at="2025-11-22T17:15:43 IST" name="setup" finished-at="2025-11-22T17:15:47 IST" duration-ms="3340" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,11 +18,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@363f6148]" started-at="2025-11-22T16:37:37 IST" name="login" finished-at="2025-11-22T16:37:47 IST" duration-ms="10442" status="PASS">
+        <test-method signature="login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@363f6148]" started-at="2025-11-22T17:15:47 IST" name="login" finished-at="2025-11-22T17:15:58 IST" duration-ms="11111" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@363f6148]" started-at="2025-11-22T16:37:47 IST" name="tearDown" finished-at="2025-11-22T16:37:48 IST" duration-ms="892" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@363f6148]" started-at="2025-11-22T17:15:58 IST" name="tearDown" finished-at="2025-11-22T17:15:59 IST" duration-ms="926" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -35,9 +35,9 @@
         </test-method> <!-- tearDown -->
       </class> <!-- SeleniumDemo.SeleniumDemo.Sample4 -->
     </test> <!-- ChromeTest -->
-    <test started-at="2025-11-22T16:37:32 IST" name="FirefoxTest" finished-at="2025-11-22T16:37:48 IST" duration-ms="16188">
+    <test started-at="2025-11-22T17:15:43 IST" name="FirefoxTest" finished-at="2025-11-22T17:16:00 IST" duration-ms="16133">
       <class name="SeleniumDemo.SeleniumDemo.Sample4">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@7e1a1da6]" started-at="2025-11-22T16:37:32 IST" name="setup" finished-at="2025-11-22T16:37:42 IST" duration-ms="9848" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@7e1a1da6]" started-at="2025-11-22T17:15:43 IST" name="setup" finished-at="2025-11-22T17:15:53 IST" duration-ms="9230" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -48,11 +48,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@7e1a1da6]" started-at="2025-11-22T16:37:42 IST" name="login" finished-at="2025-11-22T16:37:45 IST" duration-ms="2575" status="PASS">
+        <test-method signature="login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@7e1a1da6]" started-at="2025-11-22T17:15:53 IST" name="login" finished-at="2025-11-22T17:15:56 IST" duration-ms="3028" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@7e1a1da6]" started-at="2025-11-22T16:37:45 IST" name="tearDown" finished-at="2025-11-22T16:37:48 IST" duration-ms="3659" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@7e1a1da6]" started-at="2025-11-22T17:15:56 IST" name="tearDown" finished-at="2025-11-22T17:16:00 IST" duration-ms="3741" status="PASS">
           <params>
             <param index="0">
               <value>
