@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-22T16:07:08 IST" name="ParameterizedSuite" finished-at="2025-11-22T16:07:18 IST" duration-ms="10124">
+    <groups>
+    </groups>
+    <test started-at="2025-11-22T16:07:08 IST" name="FirefoxTest" finished-at="2025-11-22T16:07:18 IST" duration-ms="9856">
+      <class name="SeleniumDemo.SeleniumDemo.Sample4">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@3d4d3fe7]" started-at="2025-11-22T16:07:08 IST" name="setup" finished-at="2025-11-22T16:07:13 IST" duration-ms="4889" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@3d4d3fe7]" started-at="2025-11-22T16:07:13 IST" name="login" finished-at="2025-11-22T16:07:15 IST" duration-ms="1654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@3d4d3fe7]" started-at="2025-11-22T16:07:15 IST" name="tearDown" finished-at="2025-11-22T16:07:18 IST" duration-ms="3220" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=login status=SUCCESS method=Sample4.login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@3d4d3fe7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- SeleniumDemo.SeleniumDemo.Sample4 -->
+    </test> <!-- FirefoxTest -->
+    <test started-at="2025-11-22T16:07:08 IST" name="ChromeTest" finished-at="2025-11-22T16:07:18 IST" duration-ms="10124">
+      <class name="SeleniumDemo.SeleniumDemo.Sample4">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@54afd745]" started-at="2025-11-22T16:07:08 IST" name="setup" finished-at="2025-11-22T16:07:10 IST" duration-ms="1779" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@54afd745]" started-at="2025-11-22T16:07:10 IST" name="login" finished-at="2025-11-22T16:07:18 IST" duration-ms="7416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@54afd745]" started-at="2025-11-22T16:07:18 IST" name="tearDown" finished-at="2025-11-22T16:07:18 IST" duration-ms="629" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=login status=SUCCESS method=Sample4.login()[pri:0, instance:SeleniumDemo.SeleniumDemo.Sample4@54afd745] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- SeleniumDemo.SeleniumDemo.Sample4 -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- ParameterizedSuite -->
+</testng-results>
